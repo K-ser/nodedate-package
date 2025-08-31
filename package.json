@@ -1,5 +1,5 @@
 {
-  "name": "nodedate",
+  "name": "k-ser-nodedate",
   "version": "1.0.0",
   "description": "Un programa que maneja fechas en formato timestap y long time",
   "keywords": [
